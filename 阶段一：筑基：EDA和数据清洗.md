@@ -128,16 +128,8 @@ sns.kdeplot(train_data.loc[train_data['Survived'] == 0, 'Age'], label='Not Survi
 plt.legend()
 plt.show()
 ```
-
-
-
-
-
-
-
-
-
-
-
-
-
+## 总结：EDA 的目的
+了解数据结构：确定数据的大小、类型和分布特征。
+发现数据问题：检查缺失值、异常值或可能的数据错误。
+挖掘潜在模式：探索特征之间以及特征和目标变量之间的关系。
+指导后续步骤：为特征工程和模型选择提供依据。
